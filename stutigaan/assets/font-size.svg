@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <g id="Group_168" data-name="Group 168" transform="translate(-1742 -359)">
+    <rect id="Segmented_Control_background" data-name="Segmented Control background" width="36" height="36" rx="12" transform="translate(1742 359)" fill="currentColor"/>
+    <g id="Component_14_3" data-name="Component 14 – 3" transform="translate(1748 365)">
+      <rect id="Rectangle_187" data-name="Rectangle 187" width="24" height="24" rx="2" fill="#fff" opacity="0"/>
+      <path id="Path_18088" data-name="Path 18088" d="M234.755,14.255h-.79l-.28-.27a6.51,6.51,0,1,0-.7.7l.27.28v.79l5,4.99,1.49-1.49Zm-6,0a4.5,4.5,0,1,1,4.5-4.5A4.494,4.494,0,0,1,228.755,14.255Zm.5-7h-1v2h-2v1h2v2h1v-2h2v-1h-2Z" transform="translate(-219.255 -0.255)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

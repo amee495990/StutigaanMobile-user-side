@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "922343131718",
+    "firebase_url": "https://stutigaan.firebaseio.com",
+    "project_id": "stutigaan",
+    "storage_bucket": "stutigaan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922343131718:android:89cbcdc0a7e3cae9fbd847",
+        "android_client_info": {
+          "package_name": "com.lyricsapp.stutigaan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "922343131718-5nfiaqlodf48ddcfaera9r3ntu67t07k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCupr4_NHOjTSAgGuHjS0lsR2Tt4F5nfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "922343131718-5nfiaqlodf48ddcfaera9r3ntu67t07k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
